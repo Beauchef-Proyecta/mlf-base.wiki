@@ -1,0 +1,1 @@
+Bienvenide a la wiki de My Little Factory!
