@@ -1,7 +1,4 @@
-# Instalación de Herramientas de Software
-
-
-[[__TOC__]]
+[[_TOC_]]
 ## 1. Instalar Python 3.7.3
 
 Es muy importante que cuentes con esta versión de Python. Para instalarla, puedes elegir en esta página aquella que sea compatible con tu sistema operativo:
